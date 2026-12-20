@@ -14,7 +14,9 @@
   --shadow:0 24px 60px rgba(0,0,0,.55);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+img,video{max-width:100%}
 body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0;z-index:-3;background:
   radial-gradient(900px 600px at 85% -5%,rgba(0,224,122,.20),transparent 60%),
@@ -244,7 +246,7 @@ footer .brand{color:var(--muted);font-weight:800;letter-spacing:.14em;margin-bot
     <!-- ESPAÇO DO VÍDEO DE AGRADECIMENTO DO NELSON: substituir esta moldura pelo vídeo vertical (9:16) quando estiver pronto -->
     <div class="video-shell">
       <div class="video-frame has-video">
-        <video src="video-agradecimento-editado.mp4" poster="video-agradecimento-capa.jpg" controls playsinline preload="metadata" aria-label="Assistir ao vídeo de agradecimento do Nelson"></video>
+        <video src="video-agradecimento-editado-v2.mp4" poster="video-agradecimento-capa.jpg" controls playsinline preload="metadata" aria-label="Assistir ao vídeo de agradecimento do Nelson"></video>
       </div>
     </div>
     </div>
@@ -299,7 +301,7 @@ footer .brand{color:var(--muted);font-weight:800;letter-spacing:.14em;margin-bot
       </div>
       <br>
       <!-- RECUSAR: trocar o href="#" abaixo pela URL final (área de membros / página de obrigado) quando o upsell for publicado -->
-      <a class="decline" href="https://dashboard.kiwify.com/">Não, obrigado — só o Jejum por enquanto</a>
+      <a class="decline" href="desconto.html">Não, obrigado — só o Jejum por enquanto</a>
     </div>
 
     <div class="card guarantee reveal" style="margin-top:22px">
