@@ -15,6 +15,8 @@ body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-app
 body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(900px 600px at 85% -5%,rgba(0,224,122,.20),transparent 60%),radial-gradient(800px 600px at -10% 25%,rgba(34,211,238,.14),transparent 60%),linear-gradient(180deg,#04120d,#030b09 40%,#020806)}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 .hero{padding:44px 0 30px;text-align:center;position:relative}
+.hero,section{position:relative;overflow-x:hidden}
+@supports (overflow:clip){.hero,section{overflow-x:clip}}
 .orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:-1}
 .badge{display:inline-flex;align-items:center;gap:9px;padding:9px 18px;border-radius:999px;border:1px solid rgba(45,255,143,.4);background:rgba(0,224,122,.08);color:#c9ffe2;font-size:.8rem;font-weight:700;letter-spacing:.06em}
 .badge .pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
@@ -42,6 +44,7 @@ h1{font-size:clamp(2.2rem,7.6vw,4rem);font-weight:950;line-height:1.12;letter-sp
 .guarantee b{color:var(--ink)}
 .decline{display:inline-block;margin:28px 0 10px;color:var(--muted);font-weight:700;text-decoration:underline;text-underline-offset:4px;font-size:.95rem}
 footer{padding:34px 0 48px;color:var(--dim);font-size:.82rem;text-align:center}
+h1{text-transform:uppercase}
 </style>
 </head>
 <body>

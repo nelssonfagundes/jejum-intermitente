@@ -28,6 +28,8 @@ body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opa
   background-size:44px 44px;
   -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%);
           mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+.hero,section{position:relative;overflow-x:hidden}
+@supports (overflow:clip){.hero,section{overflow-x:clip}}
 .orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:-1}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 section{position:relative;padding:72px 0}
@@ -227,6 +229,7 @@ footer .brand{color:var(--muted);font-weight:800;letter-spacing:.14em;margin-bot
 .decline{display:inline-block;margin-top:20px;color:var(--muted);font-weight:700;text-decoration:underline;text-underline-offset:4px;font-size:.95rem}
 .decline:hover{color:var(--ink)}
 .only-here{display:inline-flex;align-items:center;gap:9px;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,215,94,.5);background:rgba(255,190,60,.09);color:#ffe9b0;font-size:.8rem;font-weight:800;letter-spacing:.08em}
+h1{text-transform:uppercase}
 </style>
 </head>
 <body>
