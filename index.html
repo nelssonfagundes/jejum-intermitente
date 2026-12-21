@@ -191,7 +191,7 @@ footer .brand{color:var(--muted);font-weight:800;letter-spacing:.14em;margin-bot
 .sticky-cta .p b{display:block;font-size:1.3rem;line-height:1}
 .sticky-cta .p span{color:var(--muted);font-size:.74rem;font-weight:700;letter-spacing:.06em}
 .sticky-cta a{margin-left:auto;background:linear-gradient(92deg,#00e07a,#2dff8f,#22d3ee);color:#02240f;font-weight:950;text-decoration:none;padding:15px 24px;border-radius:14px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,224,122,.45)}
-@media(max-width:560px){.sticky-cta{left:8px;right:8px;bottom:8px;gap:8px;padding:10px 10px 10px 14px;border-radius:16px}.sticky-cta .p{flex:0 1 auto;min-width:0}.sticky-cta .p span{font-size:.6rem;letter-spacing:.03em;white-space:nowrap}.sticky-cta .p b{font-size:1.15rem}.sticky-cta a{flex:0 1 auto;padding:13px 16px;font-size:.95rem;border-radius:12px}}
+@media(max-width:560px){.sticky-cta{left:8px;right:8px;bottom:8px;gap:10px;padding:10px;border-radius:16px;max-width:calc(100vw - 16px)}.sticky-cta .p{flex:none}.sticky-cta .p span{display:none}.sticky-cta .p b{font-size:1.25rem;white-space:nowrap}.sticky-cta a{flex:1 1 auto;min-width:0;margin-left:0;text-align:center;padding:14px 10px;font-size:1rem;border-radius:12px}}
 @media(min-width:900px){.sticky-cta{left:auto;right:28px;bottom:28px;width:430px}footer{padding-bottom:48px}}
 /* reveal */
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.25,1)}
